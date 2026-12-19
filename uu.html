@@ -1,80 +1,147 @@
-<html>
+<!DOCTYPE html>
+<html lang="de">
   <head>
-      <title>Skischule Wagstätt</title>
-      <meta name="description" content="page">
-      <meta charset="utf-8">
-      <link rel="shortcut icon" type="image/jpg" href="./favicon.ico"/>
-      <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Über uns | Skischule Wagstätt</title>
+    <meta name="description" content="Geschichte, Ziel und Team der Tiroler Skischule Jochberg Wagstätt, gegründet 2002 in Jochberg.">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#ffffff">
 
-      <!-- some tags -->
-      <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous"><link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
-      <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.13.0/css/all.css" integrity="sha384-Bfad6CLCknfcloXFOyFnlgtENryhrpZCe29RTifKEixXQZ38WheV+i/6YWSzkz3V" crossorigin="anonymous"/>
-      <link rel="stylesheet" href="uu.css">
-      <link rel="stylesheet" href="header.css">
-      <link rel="stylesheet" href="footer.css">
+    <link rel="shortcut icon" type="image/jpg" href="./favicon.ico"/>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.13.0/css/all.css" integrity="sha384-Bfad6CLCknfcloXFOyFnlgtENryhrpZCe29RTifKEixXQZ38WheV+i/6YWSzkz3V" crossorigin="anonymous"/>
+
+    <!-- Markiert, dass JavaScript läuft (für Einblend-Effekte); ohne JS bleibt alles sichtbar -->
+    <script>document.documentElement.classList.add('js');</script>
+
+    <link rel="stylesheet" href="site.css">
   </head>
   <body>
-    <div class="navbar navbar-expand-sm navbar-light navbar-lewagon">
-      <a href="index.html" class="navbar-brand">
-        <img src="Logo-Skischule.png" alt="">
+    <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+    <header class="site-header" id="top">
+      <a href="index.html">
+        <img src="Logo-Skischule.png" alt="Tiroler Skischule Jochberg Wagstätt" width="150" height="58">
       </a>
-    </div>
-    <div class="nav-bar">
-      <a href="./index.html" class="nav-elements">Home</a>
-      <a href="./kurse.html" class="nav-elements">Kurse</a>
-      <a href="./preise.html" class="nav-elements">Preise</a>
-      <a href="./events&more.html" class="nav-elements">Events & More</a>
-      <a href="./kontakt.html" class="nav-elements">Anmeldung & Imformation</a>
-      <a href="./news.html" class="nav-elements">News</a>
-      <a href="./uu.html" class="nav-elements active-breadcrum">Über Uns</a>
-    </div>
-    <!-- <div xclass="banner" style="background-image: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)), url(https://www.kitzbuehel.com/app/uploads/2020/02/0ec4cc2c-9159-482b-ac6f-1b629015f88a-930x620.jpg);"> -->
-      <div class="containerq">
-        <div class="card blind">hi</div>
-        <div class="container">
-                <h3>Geschichte</h3>
-                <p>
-                  Im Jahr 2002 haben sich die beiden Freunde Gerhard Krahbichler und Elena Dankl dazu entschlossen, gemeinsam in Jochberg
-                  die Tiroler Skischule Jochberg Wagstätt zu gründen. Gerhard Krahbichler war seines Zeichens ein Herausragender
-                  Rennläufer auf nationaler und internationaler Ebene. Auch als ‚Werbeikone‘ ist er als Hauptrolle in der <a href="https://www.youtube.com/watch?v=MUn3MVDuCHs">legendären Café
-                  de Colombia Werbung</a> für den Ski World Cup zu sehen.
-                  Elena Dankl kommt ursprünglich aus dem Tennis Sport und hat unter der Leitung von Davis Cup Coach & Sieger Niki Pilic
-                  die ‚Kids Tennis Base‘ in München-Oberschleißheim geleitet. Ihre Liebe zum Skisport hatte Elena Dankl schon als Kind
-                  entwickelt.
-                </p>
-            </div>
-            <div class="container">
-                <h3>Unser Ziel</h3>
-                <p>
-                  Entwicklung mit Spaß. Ihre ganz individuelle Betreuung und Ihr Wohlbefinden haben bei uns oberste Priorität. Anhand
-                  moderner Ausrüstung, aktueller Schulungsmethoden und unserem jungen und dynamischen Team erlernen Sie mit Hilfe
-                  einfacher, bekannter und alltagsmotorischer Bewegungen Ihre Wunschdisziplin. Egal ob Anfänger, Fortgeschritten oder
-                  Könner - Wir bringen Sie auf ein neues Niveau.
-                </p>
-            </div>
-            <div class="container">
-                <div class="text-center">
-                    <h5>Unsere Philosophie: „Genial einfach – einfach genial!“</h5>
-                </div>
-                <h3>Unser Team</h3>
-                <h5>Unser Skischulteam</h5>
-                  <img width="60%" src="TeamfotoTSJW.JPG" alt="">
-                <h5>Leitung und Organisation</h5>
-                <ul>
-                    <li>G. Krahbichler</li>
-                    <li>E. Dankl</li>
-                    <li>T. Dankl</li>
-                </ul>
-            </div>
+      <button class="nav-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="hauptmenue">
+        <span></span>
+      </button>
+      <nav class="main-nav" id="hauptmenue" aria-label="Hauptmenü">
+        <a href="./index.html">Home</a>
+        <a href="./kurse.html">Kurse</a>
+        <a href="./preise.html">Preise</a>
+        <a href="./events&more.html">Events & More</a>
+        <a href="./kontakt.html">Anmeldung & Information</a>
+        <a href="./news.html">News</a>
+        <a href="./uu.html" class="active" aria-current="page">Über Uns</a>
+      </nav>
+    </header>
+
+    <main id="inhalt">
+      <!-- Seitenkopf -->
+      <section class="hero page">
+        <img class="hero-bg" src="Carving_800x600.png" alt="">
+        <div class="hero-content">
+          <p class="eyebrow">Über uns</p>
+          <hr class="accent">
+          <h1>Seit 2002 in Jochberg</h1>
+          <p>Die Tiroler Skischule Jochberg Wagstätt: familiär geführt, mit Leidenschaft für den Skisport.</p>
+        </div>
+      </section>
+
+      <!-- Geschichte -->
+      <section class="section grey">
+        <div class="stats reveal">
+          <div class="stat"><strong>2002</strong><span>gegründet in Jochberg</span></div>
+          <div class="stat"><strong>3&times;</strong><span>Award „Beste Skischule“, 5 Schneekristalle in Gold</span></div>
+          <div class="stat"><strong>max. 5</strong><span>Teilnehmer in unseren xDIM’s Intensivkursen</span></div>
         </div>
 
-      <div class="footer">
-        <!-- option to directly open email? -->
-            <a href="mailto:info@skischule-jochberg-wagstaett.at"><i class="far fa-envelope"></i></a>
-            <a href="https://www.youtube.com/user/SkischuleWagstaett"><i class="fab fa-youtube"></i></a>
-            <a href="https://www.facebook.com/TirolerSkischuleJochbergWagstaett"><i class="fab fa-facebook"></i></a>
-            <a href="https://www.instagram.com/skischule_wagstaett_tsjw/"><i class="fab fa-instagram"></i></a>
+        <div class="narrow center reveal" style="margin-top: 70px;">
+          <p class="eyebrow">Geschichte</p>
+          <hr class="accent">
+          <p class="lead">Im Jahr 2002 haben sich die beiden Freunde Gerhard Krahbichler und Elena Dankl dazu entschlossen, gemeinsam in Jochberg die Tiroler Skischule Jochberg Wagstätt zu gründen.</p>
         </div>
-        <div class="imp text-center"><a href="impressum.html">Impressum</a></div>
+
+        <div class="founders">
+          <article class="founder reveal">
+            <div class="person-head">
+              <span class="avatar" aria-hidden="true">GK</span>
+              <div><h3>Gerhard Krahbichler</h3><small>Gründer</small></div>
+            </div>
+            <p>Gerhard Krahbichler war seines Zeichens ein herausragender Rennläufer auf nationaler und internationaler Ebene. Auch als ‚Werbeikone‘ ist er als Hauptrolle in der <a href="https://www.youtube.com/watch?v=MUn3MVDuCHs" target="_blank" rel="noopener">legendären Café de Colombia Werbung</a> für den Ski World Cup zu sehen.</p>
+          </article>
+          <article class="founder reveal">
+            <div class="person-head">
+              <span class="avatar" aria-hidden="true">ED</span>
+              <div><h3>Elena Dankl</h3><small>Gründerin</small></div>
+            </div>
+            <p>Elena Dankl kommt ursprünglich aus dem Tennissport und hat unter der Leitung von Davis Cup Coach & Sieger Niki Pilic die ‚Kids Tennis Base‘ in München-Oberschleißheim geleitet. Ihre Liebe zum Skisport hatte Elena Dankl schon als Kind entwickelt.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Ziel und Philosophie -->
+      <section class="section">
+        <div class="goal reveal">
+          <div>
+            <p class="eyebrow" style="color: var(--red);">Unser Ziel</p>
+            <hr class="accent">
+            <p class="motto">Entwicklung mit Spaß.</p>
+          </div>
+          <p class="body-text">Ihre ganz individuelle Betreuung und Ihr Wohlbefinden haben bei uns oberste Priorität. Anhand moderner Ausrüstung, aktueller Schulungsmethoden und unserem jungen und dynamischen Team erlernen Sie mit Hilfe einfacher, bekannter und alltagsmotorischer Bewegungen Ihre Wunschdisziplin. Egal ob Anfänger, Fortgeschritten oder Könner – wir bringen Sie auf ein neues Niveau.</p>
+        </div>
+      </section>
+
+      <section class="section grey center">
+        <div class="narrow reveal">
+          <p class="eyebrow">Unsere Philosophie</p>
+          <hr class="accent">
+          <p class="motto">„Genial einfach – einfach genial!“</p>
+        </div>
+      </section>
+
+      <!-- Team -->
+      <section class="section">
+        <div class="center reveal">
+          <p class="eyebrow">Unser Team</p>
+          <hr class="accent">
+          <h2>Unser Skischulteam</h2>
+        </div>
+        <figure class="team-photo reveal">
+          <img src="TeamfotoTSJW.JPG" alt="Das Team der Tiroler Skischule Jochberg Wagstätt" loading="lazy" decoding="async">
+        </figure>
+
+        <p class="people-title reveal">Leitung und Organisation</p>
+        <ul class="people reveal">
+          <li><span class="avatar" aria-hidden="true">GK</span>G. Krahbichler</li>
+          <li><span class="avatar" aria-hidden="true">ED</span>E. Dankl</li>
+          <li><span class="avatar" aria-hidden="true">TD</span>T. Dankl</li>
+        </ul>
+      </section>
+
+      <!-- Abschluss -->
+      <section class="cta-band">
+        <div class="reveal">
+          <h2>Lernen Sie uns auf der Piste kennen</h2>
+          <p>Finden Sie den passenden Kurs oder melden Sie sich direkt bei uns.</p>
+          <div class="cta-buttons">
+            <a class="btn-action" href="kurse.html">Zu den Kursen <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn-ghost light" href="kontakt.html">Kontakt</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="social">
+        <a href="mailto:info@skischule-jochberg-wagstaett.at" aria-label="E-Mail"><i class="far fa-envelope" aria-hidden="true"></i></a>
+        <a href="https://www.youtube.com/user/SkischuleWagstaett" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+        <a href="https://www.facebook.com/TirolerSkischuleJochbergWagstaett" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+        <a href="https://www.instagram.com/skischule_wagstaett_tsjw/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+      </div>
+      <div class="imp"><a href="impressum.html">Impressum</a></div>
+    </footer>
+
+    <script src="site.js" defer></script>
   </body>
 </html>
