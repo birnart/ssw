@@ -1,282 +1,190 @@
-<html>
+<!DOCTYPE html>
+<html lang="de">
   <head>
-      <title>Skischule Wagstätt</title>
-      <meta name="description" content="page">
-      <meta charset="utf-8">
-      <link rel="shortcut icon" type="image/jpg" href="./favicon.ico"/>
-      <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Preise | Skischule Wagstätt</title>
+    <meta name="description" content="Preise für Privatunterricht, Gruppenkurse, Kinderkurse, Race, Safety First, Morning Run, Night Run und Specials der Tiroler Skischule Jochberg Wagstätt.">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#ffffff">
 
-      <!-- some tags -->
-      <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous"><link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
-      <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.13.0/css/all.css" integrity="sha384-Bfad6CLCknfcloXFOyFnlgtENryhrpZCe29RTifKEixXQZ38WheV+i/6YWSzkz3V" crossorigin="anonymous"/>
-      <link rel="stylesheet" href="preise.css">
-      <link rel="stylesheet" href="header.css">
-      <link rel="stylesheet" href="footer.css">
+    <link rel="shortcut icon" type="image/jpg" href="./favicon.ico"/>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.13.0/css/all.css" integrity="sha384-Bfad6CLCknfcloXFOyFnlgtENryhrpZCe29RTifKEixXQZ38WheV+i/6YWSzkz3V" crossorigin="anonymous"/>
+
+    <!-- Markiert, dass JavaScript läuft (für Einblend-Effekte); ohne JS bleibt alles sichtbar -->
+    <script>document.documentElement.classList.add('js');</script>
+
+    <link rel="stylesheet" href="site.css">
   </head>
   <body>
-    <div class="navbar navbar-expand-sm navbar-light navbar-lewagon">
-      <a href="index.html" class="navbar-brand">
-        <img src="Logo-Skischule.png" alt="">
+    <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+    <header class="site-header" id="top">
+      <a href="index.html">
+        <img src="Logo-Skischule.png" alt="Tiroler Skischule Jochberg Wagstätt" width="150" height="58">
       </a>
-    </div>
-    <div class="nav-bar">
-      <a href="./index.html" class="nav-elements">Home</a>
-      <a href="./kurse.html" class="nav-elements">Kurse</a>
-      <a href="./preise.html" class="nav-elements active-breadcrum">Preise</a>
-      <a href="./events&more.html" class="nav-elements">Events & More</a>
-      <a href="./kontakt.html" class="nav-elements">Anmeldung & Information</a>
-      <a href="./news.html" class="nav-elements">News</a>
-      <a href="./uu.html" class="nav-elements">Über Uns</a>
-    </div>
+      <button class="nav-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="hauptmenue">
+        <span></span>
+      </button>
+      <nav class="main-nav" id="hauptmenue" aria-label="Hauptmenü">
+        <a href="./index.html">Home</a>
+        <a href="./kurse.html">Kurse</a>
+        <a href="./preise.html" class="active" aria-current="page">Preise</a>
+        <a href="./events&more.html">Events & More</a>
+        <a href="./kontakt.html">Anmeldung & Information</a>
+        <a href="./news.html">News</a>
+        <a href="./uu.html">Über Uns</a>
+      </nav>
+    </header>
 
-
-    <div class="container mb-5 mt-5">
-      <h3>Privatunterricht</h3>
-      <table class="tg">
-        <thead>
-          <tr>
-            <th class="tg-xt05">
-              <h6>Tage</h6>
-            </th>
-            <th class="tg-xt05">
-              <h6>Preis</h6>
-            </th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td class="tg-0lax">0,5 (2,5 Stunden)</td>
-            <td class="tg-0lax">289,-</td>
-          </tr>
-          <tr>
-            <td class="tg-0lax">1 (min. 5 Stunden)</td>
-            <td class="tg-0lax">389,-</td>
-          </tr>
-          <tr>
-            <td class="tg-0lac" colspan="2">Jede weitere Person 59,- . Preise pro Person in Euro inkl. 20%
-              MwSt.<br>Stornierungen bis 24 Stunden vor Kursbeginn sind kostenfrei, spätere werden in Rechnung gestellt.
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-
-    <div class="container mb-5">
-      <h3>Gruppenkurse</h3>
-      <table class="tg">
-        <thead>
-          <tr>
-            <th class="tg-xt05">
-              <h6>Tage</h6>
-            </th>
-            <th class="tg-xt06">
-              <h6>xDIM’s<br>(bis 5 Personen)</h6>
-            </th>
-            <th class="tg-xt06">
-              <h6>Regulär<br>(ab 6 Personen)</h6>
-            </th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td class="tg-0lax">1</td>
-            <td class="tg-0lax">99,-</td>
-            <td class="tg-0lax">89,-</td>
-          </tr>
-          <tr>
-            <td class="tg-0lax">2</td>
-            <td class="tg-0lax">219,-</td>
-            <td class="tg-0lax">209,-</td>
-          </tr>
-          <tr>
-            <td class="tg-0lax">3</td>
-            <td class="tg-0lax">329,-</td>
-            <td class="tg-0lax">279,-</td>
-          </tr>
-          <tr>
-            <td class="tg-0lax">4</td>
-            <td class="tg-0lax">399,-</td>
-            <td class="tg-0lax">349,-</td>
-          </tr>
-          <tr>
-            <td class="tg-0lax">5</td>
-            <td class="tg-0lax">489,-</td>
-            <td class="tg-0lax">389,-</td>
-          </tr>
-          <tr>
-            <td class="tg-0lax">6</td>
-            <td class="tg-0lax">559,-</td>
-            <td class="tg-0lax">449,-</td>
-          </tr>
-          <tr>
-            <td class="tg-0lac" colspan="3">Preise pro Person in Euro inkl. 20% MwSt.<br>Stornierungen bis 24 Stunden vor
-              Kursbeginn sind kostenfrei, spätere werden in Rechnung gestellt.</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    <div class="container mb-5">
-      <h3>Special Kids Offer</h3>
-      <table class="tg">
-        <thead>
-          <tr>
-            <th class="tg-xt05">
-              <h6>Tage</h6>
-            </th>
-            <th class="tg-xt05">
-              <h6>Special Kids Offer</h6>
-            </th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td class="tg-0lax">0,5</td>
-            <td class="tg-0lax">119,-</td>
-          </tr>
-          <tr>
-            <td class="tg-0lac" colspan="2">Preise pro Kind in Euro inkl. 20% MwSt.<br>Stornierungen bis 24 Stunden vor
-              Kursbeginn sind kostenfrei, spätere werden in Rechnung gestellt.</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    <div class="container mb-5">
-      <h3>Race</h3>
-      <table class="tg">
-        <thead>
-          <tr>
-            <th class="tg-xt05">
-              <h6>Dauer</h6>
-            </th>
-            <th class="tg-xt05">
-              <h6>xDIM’s Race</h6>
-            </th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td class="tg-0lax">Nach Vereinbarung</td>
-            <td class="tg-0lax">259,-</td>
-          </tr>
-          <tr>
-            <td class="tg-0lac" colspan="2">Min. Teilnehmeranzahl 3 Personen<br>Preise pro Person in Euro inkl. 20%
-              MwSt.<br>Stornierungen bis 24 Stunden vor Kursbeginn sind kostenfrei, spätere werden in Rechnung gestellt.
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    <div class="container mb-5">
-      <h3>Safety First</h3>
-      <table class="tg">
-        <thead>
-          <tr>
-            <th class="tg-xt05">
-              <h6>Dauer</h6>
-            </th>
-            <th class="tg-xt05">
-              <h6>Safety First</h6>
-            </th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td class="tg-0lax">Nach Vereinbarung</td>
-            <td class="tg-0lax">249,-</td>
-          </tr>
-          <tr>
-            <td class="tg-0lac" colspan="2">Min. Teilnehmeranzahl 4 Personen<br>Preise pro Person in Euro inkl. 20%
-              MwSt.<br>Stornierungen bis 24 Stunden vor Kursbeginn sind kostenfrei, spätere werden in Rechnung gestellt.
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    <div class="container mb-5">
-      <h3>Morning Run</h3>
-      <table class="tg">
-        <thead>
-          <tr>
-            <th class="tg-xt05">
-              <h6>Dauer</h6>
-            </th>
-            <th class="tg-xt05">
-              <h6>Morning Run</h6>
-            </th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td class="tg-0lax"><br>08:30 – 10:00 Uhr</td>
-            <td class="tg-0lax"><br>119,-</td>
-          </tr>
-          <tr>
-            <td class="tg-0lac" colspan="2"><br>Preise pro Person in Euro inkl. 20% MwSt.<br>Stornierungen bis 24 Stunden
-              vor Kursbeginn sind kostenfrei, spätere werden in Rechnung gestellt.</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    <div class="container mb-5">
-      <h3>Night Run</h3>
-      <table class="tg">
-        <thead>
-          <tr>
-            <th class="tg-xt05">
-              <h6>Dauer</h6>
-            </th>
-            <th class="tg-xt05">
-              <h6>Night Run</h6>
-            </th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td class="tg-0lax"><br>Do. 18:30 – 20:00 Uhr</td>
-            <td class="tg-0lax"><br>169,-</td>
-          </tr>
-          <tr>
-            <td class="tg-0lac" colspan="2"><br>Preise pro Person in Euro inkl. 20% MwSt.<br>Stornierungen bis 24 Stunden
-              vor Kursbeginn sind kostenfrei, spätere werden in Rechnung gestellt.</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    <div class="container mb-5">
-      <h3>Specials</h3>
-      <table class="tg">
-        <thead>
-          <tr>
-            <th class="tg-xt05">
-              <h6>Dauer</h6>
-            </th>
-            <th class="tg-xt05">
-              <h6>Skitouren/ Langlauf/ Telemark</h6>
-            </th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td class="tg-0lax">Nach Vereinbarung</td>
-            <td class="tg-0lax">Preis auf Anfrage</td>
-          </tr>
-          <tr>
-            <td class="tg-0lac" colspan="2">Preise pro Person in Euro inkl. 20% MwSt.<br>Stornierungen bis 24 Stunden vor
-              Kursbeginn sind kostenfrei, spätere werden in Rechnung gestellt.;</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-        <div class="footer">
-            <!-- option to directly open email? -->
-            <a href="mailto:info@skischule-jochberg-wagstaett.at"><i class="far fa-envelope"></i></a>
-            <a href="https://www.youtube.com/user/SkischuleWagstaett"><i class="fab fa-youtube"></i></a>
-            <a href="https://www.facebook.com/TirolerSkischuleJochbergWagstaett"><i class="fab fa-facebook"></i></a>
-            <a href="https://www.instagram.com/skischule_wagstaett_tsjw/"><i class="fab fa-instagram"></i></a>
+    <main id="inhalt">
+      <!-- Seitenkopf -->
+      <section class="hero page">
+        <img class="hero-bg" src="Skilehrer_800x300.png" alt="">
+        <div class="hero-content">
+          <p class="eyebrow">Übersicht</p>
+          <hr class="accent">
+          <h1>Preise</h1>
+          <p>Alle Kurse und Angebote auf einen Blick.</p>
         </div>
-            <div class="imp text-center"><a href="impressum.html">Impressum</a></div>
+      </section>
 
-</body>
+      <!-- Schnellnavigation -->
+      <nav class="subnav" aria-label="Preise auf dieser Seite">
+        <div class="subnav-inner">
+          <a href="#privat">Privatunterricht</a>
+          <a href="#gruppe">Gruppenkurse</a>
+          <a href="#kids">Special Kids</a>
+          <a href="#race">Race</a>
+          <a href="#safety">Safety First</a>
+          <a href="#morning">Morning Run</a>
+          <a href="#night">Night Run</a>
+          <a href="#specials">Specials</a>
+        </div>
+      </nav>
+
+      <section class="section grey">
+        <div class="info-strip reveal">
+          <span><i class="fas fa-euro-sign" aria-hidden="true"></i>Alle Preise pro Person in Euro inkl. 20&nbsp;% MwSt.</span>
+          <span><i class="far fa-calendar-check" aria-hidden="true"></i>Stornierungen bis 24 Stunden vor Kursbeginn sind kostenfrei, spätere werden in Rechnung gestellt.</span>
+        </div>
+
+        <div class="price-grid two">
+          <article class="price-card reveal" id="privat">
+            <header class="price-head">
+              <h2>Privatunterricht</h2>
+              <a class="price-link" href="kurse.html#privat">Zum Kurs <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+            </header>
+            <table class="price-table">
+              <thead>
+                <tr><th>Dauer</th><th>Preis</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>½ Tag (2,5 Stunden)</td><td>€ 289,–</td></tr>
+                <tr><td>1 Tag (min. 5 Stunden)</td><td>€ 389,–</td></tr>
+              </tbody>
+            </table>
+            <p class="price-note"><i class="fas fa-user-plus" aria-hidden="true"></i><span>Jede weitere Person € 59,–</span></p>
+          </article>
+
+          <article class="price-card reveal" id="gruppe">
+            <header class="price-head">
+              <h2>Gruppenkurse</h2>
+              <a class="price-link" href="kurse.html#gruppe">Zum Kurs <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+            </header>
+            <table class="price-table">
+              <thead>
+                <tr>
+                  <th>Tage</th>
+                  <th>xDIM’s<small>bis 5 Personen</small></th>
+                  <th>Regulär<small>ab 6 Personen</small></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>1</td><td>€ 99,–</td><td>€ 89,–</td></tr>
+                <tr><td>2</td><td>€ 219,–</td><td>€ 209,–</td></tr>
+                <tr><td>3</td><td>€ 329,–</td><td>€ 279,–</td></tr>
+                <tr><td>4</td><td>€ 399,–</td><td>€ 349,–</td></tr>
+                <tr><td>5</td><td>€ 489,–</td><td>€ 389,–</td></tr>
+                <tr><td>6</td><td>€ 559,–</td><td>€ 449,–</td></tr>
+              </tbody>
+            </table>
+          </article>
+        </div>
+
+        <div class="price-grid three">
+          <article class="price-card reveal" id="kids">
+            <header class="price-head">
+              <h2>Special Kids Offer</h2>
+              <a class="price-link" href="kurse.html#kids">Zum Kurs <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+            </header>
+            <p class="price-meta"><i class="far fa-clock" aria-hidden="true"></i><span>½ Tag (2,5 Stunden)</span></p>
+            <p class="price-big"><span class="cur">€</span>119,–<small>pro Kind</small></p>
+          </article>
+          <article class="price-card reveal" id="race">
+            <header class="price-head">
+              <h2>Race</h2>
+              <a class="price-link" href="kurse.html#race">Zum Kurs <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+            </header>
+            <p class="price-meta"><i class="far fa-clock" aria-hidden="true"></i><span>Dauer nach Vereinbarung</span></p>
+            <p class="price-big"><span class="cur">€</span>259,–<small>pro Person</small></p>
+            <p class="price-note"><i class="fas fa-users" aria-hidden="true"></i><span>Min. Teilnehmeranzahl 3 Personen</span></p>
+          </article>
+          <article class="price-card reveal" id="safety">
+            <header class="price-head">
+              <h2>Safety First</h2>
+              <a class="price-link" href="kurse.html#safety">Zum Kurs <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+            </header>
+            <p class="price-meta"><i class="far fa-clock" aria-hidden="true"></i><span>Dauer nach Vereinbarung</span></p>
+            <p class="price-big"><span class="cur">€</span>249,–<small>pro Person</small></p>
+            <p class="price-note"><i class="fas fa-users" aria-hidden="true"></i><span>Min. Teilnehmeranzahl 4 Personen</span></p>
+          </article>
+          <article class="price-card reveal" id="morning">
+            <header class="price-head">
+              <h2>Morning Run</h2>
+              <a class="price-link" href="kurse.html#morning">Zum Kurs <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+            </header>
+            <p class="price-meta"><i class="far fa-clock" aria-hidden="true"></i><span>08:30 – 10:00 Uhr</span></p>
+            <p class="price-big"><span class="cur">€</span>119,–<small>pro Person</small></p>
+          </article>
+          <article class="price-card reveal" id="night">
+            <header class="price-head">
+              <h2>Night Run</h2>
+              
+            </header>
+            <p class="price-meta"><i class="far fa-moon" aria-hidden="true"></i><span>Do. 18:30 – 20:00 Uhr</span></p>
+            <p class="price-big"><span class="cur">€</span>169,–<small>pro Person</small></p>
+          </article>
+          <article class="price-card reveal" id="specials">
+            <header class="price-head">
+              <h2>Specials</h2>
+              <a class="price-link" href="kurse.html#specials">Zum Kurs <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+            </header>
+            <p class="price-meta"><i class="far fa-clock" aria-hidden="true"></i><span>Skitouren / Langlauf / Telemark, nach Vereinbarung</span></p>
+            <p class="price-big text">Preis auf Anfrage</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Abschluss -->
+      <section class="cta-band">
+        <div class="reveal">
+          <h2>Bereit für die Piste?</h2>
+          <p>Fragen Sie Ihren Wunschkurs an, wir melden uns mit allen Details bei Ihnen.</p>
+          <a class="btn-action" href="kontakt.html">Jetzt anfragen <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="social">
+        <a href="mailto:info@skischule-jochberg-wagstaett.at" aria-label="E-Mail"><i class="far fa-envelope" aria-hidden="true"></i></a>
+        <a href="https://www.youtube.com/user/SkischuleWagstaett" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+        <a href="https://www.facebook.com/TirolerSkischuleJochbergWagstaett" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+        <a href="https://www.instagram.com/skischule_wagstaett_tsjw/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+      </div>
+      <div class="imp"><a href="impressum.html">Impressum</a></div>
+    </footer>
+
+    <script src="site.js" defer></script>
+  </body>
 </html>
