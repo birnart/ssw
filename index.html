@@ -1,81 +1,212 @@
-<html>
+<!DOCTYPE html>
+<html lang="de">
   <head>
     <title>Skischule Wagstätt</title>
-    <meta name="description" content="Ski Schule in Jochberg, Kitzbühl">
+    <meta name="description" content="Die Tiroler Skischule Jochberg Wagstätt ist nun Teil der Skischule Klabacher.">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <link rel="shortcut icon" type="image/jpg" href="./favicon.ico"/>
-
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.13.0/css/all.css" integrity="sha384-Bfad6CLCknfcloXFOyFnlgtENryhrpZCe29RTifKEixXQZ38WheV+i/6YWSzkz3V" crossorigin="anonymous"/>
-    <link rel="stylesheet" href="home.css">
-    <link rel="stylesheet" href="header.css">
-    <link rel="stylesheet" href="footer.css">
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
 
     <style>
-      /* Merger notice: reuses the banner, welcome and button look from home.css */
-      .merger-banner {
-        position: relative;
+      /* Eigenständige Styles für die Hinweisseite (ersetzt Bootstrap, home.css, header.css, footer.css) */
+      :root {
+        --red: #d61c27;
+        --red-dark: #b3121c;
+        --ink: #1d232b;
+        --grey: #eeeeee;
+        --muted: #6c757d;
+      }
+      *, *::before, *::after { box-sizing: border-box; }
+      html, body { height: 100%; }
+      body {
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        color: var(--ink);
+        background: #fff;
+        -webkit-font-smoothing: antialiased;
+      }
+      a { color: inherit; }
+
+      /* Kopfzeile */
+      .site-header {
         display: flex;
         align-items: center;
-        min-height: 70vh;
-        padding: 60px 0;
+        padding: 14px 6%;
+        background: #fff;
+        box-shadow: 0 1px 12px rgba(0,0,0,0.06);
+        position: relative;
+        z-index: 2;
+      }
+      .site-header img { height: 58px; width: auto; display: block; }
+
+      /* Banner */
+      .hero {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        min-height: 520px;
+        padding: 80px 6%;
+        background-color: #0d1b3a;
+        background-image:
+          linear-gradient(90deg, rgba(8,14,30,0.82) 0%, rgba(8,14,30,0.55) 45%, rgba(8,14,30,0.15) 100%),
+          url(./placeholder5.png);
         background-size: cover;
-        background-position: center;
-        background-image: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)), url(./placeholder5.png);
+        background-position: center right;
       }
-      .merger-banner .welcome {
-        position: static;
-        padding: 0 9%;
-        max-width: 900px;
+      .hero-content {
+        max-width: 640px;
+        color: #fff;
+        animation: rise .8s ease-out both;
+      }
+      .eyebrow {
         margin: 0;
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: .18em;
+        text-transform: uppercase;
+        color: rgba(255,255,255,0.7);
       }
-      .merger-banner .welcome h1 {
-        margin: 6px 0 14px;
+      .accent {
+        width: 48px;
+        height: 3px;
+        margin: 18px 0 22px;
+        background: var(--red);
+        border: 0;
       }
-      .merger-banner .welcome p {
-        opacity: .85;
+      .hero h1 {
+        margin: 0 0 22px;
+        font-size: clamp(28px, 4vw, 44px);
+        line-height: 1.15;
+        font-weight: 700;
+        letter-spacing: -.01em;
+        text-shadow: 0 2px 12px rgba(0,0,0,0.25);
       }
-      .merger-banner .btn-action {
-        margin-top: 24px;
+      .hero p {
+        margin: 0 0 14px;
+        font-size: clamp(17px, 1.6vw, 19px);
+        line-height: 1.6;
+        color: rgba(255,255,255,0.85);
+      }
+      .hero .signature {
+        margin-top: 4px;
+        font-style: italic;
+        color: rgba(255,255,255,0.65);
+      }
+      .btn-action {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        margin-top: 26px;
+        padding: 14px 24px;
         font-size: 16px;
+        font-weight: 600;
+        color: #fff;
+        background: var(--red);
+        border-radius: 4px;
+        text-decoration: none;
+        box-shadow: 0 6px 18px rgba(214,28,39,0.35);
+        transition: background .2s ease, transform .2s ease;
       }
-      .merger-banner .btn-action i {
-        margin-left: 8px;
+      .btn-action:hover,
+      .btn-action:focus-visible {
+        background: var(--red-dark);
+        transform: translateY(-1px);
+        color: #fff;
+        text-decoration: none;
+      }
+      .btn-action i { transition: transform .2s ease; }
+      .btn-action:hover i { transform: translateX(3px); }
+      .btn-action:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+      .url-hint {
+        display: block;
+        margin-top: 12px;
+        font-size: 14px;
+        color: rgba(255,255,255,0.55);
+      }
+
+      /* Fußzeile */
+      .site-footer {
+        padding: 28px 6% 22px;
+        background: var(--grey);
+        text-align: center;
+      }
+      .social {
+        display: flex;
+        justify-content: center;
+        gap: 14px;
+        margin-bottom: 16px;
+      }
+      .social a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        background: #fff;
+        color: var(--muted);
+        font-size: 19px;
+        text-decoration: none;
+        transition: color .2s ease, background .2s ease;
+      }
+      .social a:hover { color: #fff; background: var(--red); }
+      .imp { font-size: 13px; color: var(--muted); }
+      .imp a { color: var(--muted); text-decoration: none; }
+      .imp a:hover { color: var(--ink); text-decoration: underline; }
+
+      @keyframes rise {
+        from { opacity: 0; transform: translateY(14px); }
+        to   { opacity: 1; transform: none; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .hero-content { animation: none; }
+        .btn-action, .btn-action i, .social a { transition: none; }
       }
       @media (max-width: 600px) {
-        .merger-banner .welcome h1 { font-size: 26px; }
-        .merger-banner .welcome p { font-size: 17px; }
+        .site-header img { height: 46px; }
+        .hero {
+          padding: 56px 7%;
+          min-height: 0;
+          background-image:
+            linear-gradient(rgba(8,14,30,0.72), rgba(8,14,30,0.72)),
+            url(./placeholder5.png);
+        }
+        .btn-action { width: 100%; justify-content: center; }
       }
     </style>
   </head>
   <body>
-    <div class="navbar navbar-expand-sm navbar-light navbar-lewagon">
-      <a href="https://www.skischuleklabacher.at/" class="navbar-brand">
-        <img src="Logo-Skischule.png" alt="Skischule Wagstätt">
+    <header class="site-header">
+      <a href="https://www.skischuleklabacher.at/">
+        <img src="Logo-Skischule.png" alt="Tiroler Skischule Jochberg Wagstätt">
       </a>
-    </div>
+    </header>
 
-    <div class="merger-banner">
-      <div class="welcome">
-        <p>Liebe Gäste,</p>
+    <main class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">In eigener Sache</p>
+        <hr class="accent">
         <h1>Die Tiroler Skischule Jochberg Wagstätt ist nun Teil der Skischule Klabacher.</h1>
         <p>Nach über 20 Jahren in Jochberg wurde unsere Skischule mit der Skischule Klabacher zusammengelegt. Kurse, Preise und Anmeldung finden Sie künftig ausschließlich auf deren Website.</p>
-        <p>Wir danken Ihnen für Ihre Treue in all den Jahren.</p>
-        <a class="btn-action" href="https://www.skischuleklabacher.at/">Zur Skischule Klabacher <i class="fas fa-arrow-right"></i></a>
+        <p class="signature">Wir danken Ihnen für Ihre Treue in all den Jahren.</p>
+        <a class="btn-action" href="https://www.skischuleklabacher.at/">Zur Skischule Klabacher <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        <span class="url-hint">www.skischuleklabacher.at</span>
       </div>
-    </div>
+    </main>
 
-    <div class="footer">
-      <a href="mailto:info@skischule-jochberg-wagstaett.at"><i class="far fa-envelope"></i></a>
-      <a href="https://www.youtube.com/user/SkischuleWagstaett"><i class="fab fa-youtube"></i></a>
-      <a href="https://www.facebook.com/TirolerSkischuleJochbergWagstaett"><i class="fab fa-facebook"></i></a>
-      <a href="https://www.instagram.com/skischule_wagstaett_tsjw/"><i class="fab fa-instagram"></i></a>
-    </div>
-    <div class="imp text-center"><a href="impressum.html">Impressum</a></div>
-
+    <footer class="site-footer">
+      <div class="social">
+        <a href="mailto:info@skischule-jochberg-wagstaett.at" aria-label="E-Mail"><i class="far fa-envelope"></i></a>
+        <a href="https://www.youtube.com/user/SkischuleWagstaett" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        <a href="https://www.facebook.com/TirolerSkischuleJochbergWagstaett" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/skischule_wagstaett_tsjw/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+      <div class="imp"><a href="impressum.html">Impressum</a></div>
+    </footer>
   </body>
 </html>
 
@@ -188,7 +319,8 @@
     </div>
   </div>
 
-  Benötigte Skripte für das Karussell (im <head> wieder einfügen):
+  Zum Wiederherstellen im <head> wieder einfügen: Bootstrap 4 + 3 CSS, home.css, header.css, footer.css
+  sowie die Skripte für das Karussell:
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
   <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
 -->
