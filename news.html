@@ -1,84 +1,109 @@
-<html>
+<!DOCTYPE html>
+<html lang="de">
   <head>
-      <title>Skischule Wagstätt</title>
-      <meta name="description" content="page">
-      <meta charset="utf-8">
-      <link rel="shortcut icon" type="image/jpg" href="./favicon.ico"/>
-      <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>News | Skischule Wagstätt</title>
+    <meta name="description" content="Neuigkeiten, offene Stellen und Partner der Tiroler Skischule Jochberg Wagstätt.">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#ffffff">
 
-      <!-- some tags -->
-      <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous"><link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
-      <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.13.0/css/all.css" integrity="sha384-Bfad6CLCknfcloXFOyFnlgtENryhrpZCe29RTifKEixXQZ38WheV+i/6YWSzkz3V" crossorigin="anonymous"/>
-      <link rel="stylesheet" href="news.css">
-      <link rel="stylesheet" href="header.css">
-      <link rel="stylesheet" href="footer.css">
+    <link rel="shortcut icon" type="image/jpg" href="./favicon.ico"/>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.13.0/css/all.css" integrity="sha384-Bfad6CLCknfcloXFOyFnlgtENryhrpZCe29RTifKEixXQZ38WheV+i/6YWSzkz3V" crossorigin="anonymous"/>
+
+    <!-- Markiert, dass JavaScript läuft (für Einblend-Effekte); ohne JS bleibt alles sichtbar -->
+    <script>document.documentElement.classList.add('js');</script>
+
+    <link rel="stylesheet" href="site.css">
   </head>
   <body>
-    <div class="navbar navbar-expand-sm navbar-light navbar-lewagon">
-      <a href="index.html" class="navbar-brand">
-        <img src="Logo-Skischule.png" alt="">
+    <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+    <header class="site-header" id="top">
+      <a href="index.html">
+        <img src="Logo-Skischule.png" alt="Tiroler Skischule Jochberg Wagstätt" width="150" height="58">
       </a>
-    </div>
-    <div class="nav-bar">
-      <a href="./index.html" class="nav-elements">Home</a>
-      <a href="./kurse.html" class="nav-elements">Kurse</a>
-      <a href="./preise.html" class="nav-elements">Preise</a>
-      <a href="./events&more.html" class="nav-elements">Events & More</a>
-      <a href="./kontakt.html" class="nav-elements">Anmeldung & Imformation</a>
-      <a href="./news.html" class="nav-elements active-breadcrum">News</a>
-      <a href="./uu.html" class="nav-elements">Über Uns</a>
-    </div>
-    <div class="banner"
-      style="background-image: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)), url(./placeholder5.png);">
-    </div>
-    <div class="infocard">
-      <div class="container text-center">
-        <a href="https://www.instagram.com/skischule_wagstaett_tsjw/" class="blog"><i class="fab fa-instagram"></i></a>
-      </div>
-    </div>
-    <div class="infocardalt">
-      <div class="container">
-        <div class="text-center">
-          <h4>Wir suchen noch Verstärkung für die Wintersaison 2025/2026:</h4>
+      <button class="nav-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="hauptmenue">
+        <span></span>
+      </button>
+      <nav class="main-nav" id="hauptmenue" aria-label="Hauptmenü">
+        <a href="./index.html">Home</a>
+        <a href="./kurse.html">Kurse</a>
+        <a href="./preise.html">Preise</a>
+        <a href="./events&more.html">Events & More</a>
+        <a href="./kontakt.html">Anmeldung & Information</a>
+        <a href="./news.html" class="active" aria-current="page">News</a>
+        <a href="./uu.html">Über Uns</a>
+      </nav>
+    </header>
+
+    <main id="inhalt">
+      <!-- Seitenkopf -->
+      <section class="hero page">
+        <img class="hero-bg" src="placeholder5.png" alt="">
+        <div class="hero-content">
+          <p class="eyebrow">Aktuelles</p>
+          <hr class="accent">
+          <h1>News</h1>
+          <p>Neuigkeiten, offene Stellen und unsere Partner.</p>
         </div>
-        <ul>
-          <li>Ski- und SnowboardlehrerInnen jeder Ausbildungsstufe (Anwärter/Landeslehrer)</li>
-          <li>KinderbetreuerInnen</li>
-        </ul>
-        <p>Wir freuen uns über deine Kontaktaufnahme und werden uns schnellstmöglich mit dir in Verbindung setzen.</p>
-      </div>
-    </div>
-    <div class="infocard">
-      <div class="container text-center align-middle">
-        <div class="row">
-          <div class="col-12">
-            <h3>Partner</h3>
+      </section>
+
+      <section class="section grey">
+        <div class="news-stack">
+          <!-- Instagram -->
+          <div class="insta-banner reveal">
+            <span class="insta-icon"><i class="fab fa-instagram" aria-hidden="true"></i></span>
+            <div class="insta-text">
+              <h2>Aktuelles auf Instagram</h2>
+              <p>Bilder und Neuigkeiten vom Berg: @skischule_wagstaett_tsjw</p>
+            </div>
+            <a class="btn-action" href="https://www.instagram.com/skischule_wagstaett_tsjw/" target="_blank" rel="noopener">Folgen <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
           </div>
-          <div class="col-12 col-sm-6 col-md-4 col-lg-2 mb-4 text-center align-middle">
-            <a href="https://www.dankl.com/"><img src="dp-MCP_Logo.png" alt=""></a>
-          </div>
-          <div class="col-12 col-sm-6 col-md-4 col-lg-2 mb-4 text-center align-middle">
-            <a href="https://www.head.com/de_DE/"><img src="HEAD-Wordmark-black.png" alt=""></a>
-          </div>
-          <div class="col-12 col-sm-6 col-md-4 col-lg-2 mb-4 text-center align-middle">
-            <a href="https://www.cumlaudeimmobilia.com/de"><img src="Logo_CLI_dunkelgrau.png" alt=""></a>
-          </div>
-          <div class="col-12 col-sm-6 col-md-6 col-lg-2 mb-4 text-center align-middle">
-            <a href="https://www.orhideal-image.com/magazin/aktuelle-ausgabe.html"><img src="orhideal.png" alt=""></a>
-          </div>
-          <div class="col-12 col-sm-6 col-md-6 col-lg-2 mb-4 text-center align-middle">
-            <a href="http://www.sportscare.at/"><img src="sportscare_logo_4c_1.png" alt=""></a>
-          </div>
+
+          <!-- Jobs -->
+          <article class="job-card reveal">
+            <span class="tag">Jobs</span>
+            <h2>Wir suchen noch Verstärkung für die Wintersaison 2025/2026</h2>
+            <ul class="roles">
+              <li><i class="fas fa-skiing" aria-hidden="true"></i><span>Ski- und SnowboardlehrerInnen jeder Ausbildungsstufe (Anwärter/Landeslehrer)</span></li>
+              <li><i class="fas fa-child" aria-hidden="true"></i><span>KinderbetreuerInnen</span></li>
+            </ul>
+            <p>Wir freuen uns über deine Kontaktaufnahme und werden uns schnellstmöglich mit dir in Verbindung setzen.</p>
+            <div class="course-actions">
+              <a class="btn-action" href="kontakt.html">Kontakt aufnehmen <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+              <a class="btn-ghost" href="tel:+436643583389"><i class="fas fa-phone" aria-hidden="true" style="margin-right: 8px;"></i>Anrufen</a>
+            </div>
+          </article>
         </div>
+      </section>
+
+      <!-- Partner -->
+      <section class="section">
+        <div class="center reveal">
+          <p class="eyebrow">Gemeinsam stark</p>
+          <hr class="accent">
+          <h2>Partner</h2>
+        </div>
+        <div class="partner-grid reveal">
+          <a href="https://www.dankl.com/" target="_blank" rel="noopener" aria-label="Dankl Partners"><img src="dp-MCP_Logo.png" alt="Dankl Partners" loading="lazy" decoding="async"></a>
+          <a href="https://www.head.com/de_DE/" target="_blank" rel="noopener" aria-label="HEAD"><img src="HEAD-Wordmark-black.png" alt="HEAD" loading="lazy" decoding="async"></a>
+          <a href="https://www.cumlaudeimmobilia.com/de" target="_blank" rel="noopener" aria-label="Cum Laude Immobilia"><img src="Logo_CLI_dunkelgrau.png" alt="Cum Laude Immobilia" loading="lazy" decoding="async"></a>
+          <a href="https://www.orhideal-image.com/magazin/aktuelle-ausgabe.html" target="_blank" rel="noopener" aria-label="Orhideal Image"><img src="orhideal.png" alt="Orhideal Image" loading="lazy" decoding="async"></a>
+          <a href="http://www.sportscare.at/" target="_blank" rel="noopener" aria-label="Sportscare"><img src="sportscare_logo_4c_1.png" alt="Sportscare" loading="lazy" decoding="async"></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="social">
+        <a href="mailto:info@skischule-jochberg-wagstaett.at" aria-label="E-Mail"><i class="far fa-envelope" aria-hidden="true"></i></a>
+        <a href="https://www.youtube.com/user/SkischuleWagstaett" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+        <a href="https://www.facebook.com/TirolerSkischuleJochbergWagstaett" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+        <a href="https://www.instagram.com/skischule_wagstaett_tsjw/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
       </div>
-    </div>
-    <div class="footer">
-      <!-- option to directly open email? -->
-      <a href="mailto:info@skischule-jochberg-wagstaett.at"><i class="far fa-envelope"></i></a>
-      <a href="https://www.youtube.com/user/SkischuleWagstaett"><i class="fab fa-youtube"></i></a>
-      <a href="https://www.facebook.com/TirolerSkischuleJochbergWagstaett"><i class="fab fa-facebook"></i></a>
-      <a href="https://www.instagram.com/skischule_wagstaett_tsjw/"><i class="fab fa-instagram"></i></a>
-    </div>
-    <div class="imp text-center"><a href="impressum.html">Impressum</a></div>
+      <div class="imp"><a href="impressum.html">Impressum</a></div>
+    </footer>
+
+    <script src="site.js" defer></script>
   </body>
 </html>
