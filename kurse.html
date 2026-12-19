@@ -1,220 +1,269 @@
-<html>
+<!DOCTYPE html>
+<html lang="de">
   <head>
-      <title>Skischule Wagstätt</title>
-      <meta name="description" content="page">
-      <meta charset="utf-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kurse | Skischule Wagstätt</title>
+    <meta name="description" content="Privatunterricht, Gruppenkurse, Kinderkurse, Race, Safety First, Morning Run und Specials der Tiroler Skischule Jochberg Wagstätt.">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#ffffff">
 
-      <link rel="shortcut icon" type="image/jpg" href="./favicon.ico"/>
+    <link rel="shortcut icon" type="image/jpg" href="./favicon.ico"/>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.13.0/css/all.css" integrity="sha384-Bfad6CLCknfcloXFOyFnlgtENryhrpZCe29RTifKEixXQZ38WheV+i/6YWSzkz3V" crossorigin="anonymous"/>
 
-      <!-- some tags -->
+    <!-- Markiert, dass JavaScript läuft (für Einblend-Effekte); ohne JS bleibt alles sichtbar -->
+    <script>document.documentElement.classList.add('js');</script>
 
-      <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous"><link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
-      <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.13.0/css/all.css" integrity="sha384-Bfad6CLCknfcloXFOyFnlgtENryhrpZCe29RTifKEixXQZ38WheV+i/6YWSzkz3V" crossorigin="anonymous"/>
-      <link rel="stylesheet" href="kurse.css">
-      <link rel="stylesheet" href="header.css">
-      <link rel="stylesheet" href="footer.css">
-    </head>
-    <body>
-        <div class="navbar navbar-expand-sm navbar-light navbar-lewagon">
-          <a href="index.html" class="navbar-brand">
-              <img src="Logo-Skischule.png" alt="">
-          </a>
+    <link rel="stylesheet" href="site.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+    <header class="site-header" id="top">
+      <a href="index.html">
+        <img src="Logo-Skischule.png" alt="Tiroler Skischule Jochberg Wagstätt" width="150" height="58">
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="hauptmenue">
+        <span></span>
+      </button>
+      <nav class="main-nav" id="hauptmenue" aria-label="Hauptmenü">
+        <a href="./index.html">Home</a>
+        <a href="./kurse.html" class="active" aria-current="page">Kurse</a>
+        <a href="./preise.html">Preise</a>
+        <a href="./events&more.html">Events & More</a>
+        <a href="./kontakt.html">Anmeldung & Information</a>
+        <a href="./news.html">News</a>
+        <a href="./uu.html">Über Uns</a>
+      </nav>
+    </header>
+
+    <main id="inhalt">
+      <!-- Seitenkopf -->
+      <section class="hero page">
+        <img class="hero-bg" src="Carving_800x600_bw.png" alt="">
+        <div class="hero-content">
+          <p class="eyebrow">Unser Angebot</p>
+          <hr class="accent">
+          <h1>Kurse</h1>
+          <p>Vom Privatunterricht bis zur Skitour: für Kinder und Erwachsene, für jedes Niveau.</p>
         </div>
-        <div class="nav-bar">
-            <a href="./index.html" class="nav-elements">Home</a>
-            <a href="./kurse.html" class="nav-elements active-breadcrum">Kurse</a>
-            <a href="./preise.html" class="nav-elements">Preise</a>
-            <a href="./events&more.html" class="nav-elements">Events & More</a>
-            <a href="./kontakt.html" class="nav-elements">Anmeldung & Information</a>
-            <a href="./news.html" class="nav-elements">News</a>
-            <a href="./uu.html" class="nav-elements">Über Uns</a>
-        </div>
+      </section>
 
-        <!-- card one -->
-        <div class="coursecard" style="background-image: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.7)), url(Carving_800x600_bw.png);
-        ">
-            <div class="row">
-                <div class="title col-12 col-md-6">
-                    <h2>Privatunterricht Ski & Snowboard</h2>
-                    <img src="Logo-Stern.png" alt="" class="logoski">
-                    <h6>Kinder & Erwachsene</h6>
-                    <h6>Teilnehmer: 1-2 Personen</h6>
-                    <h6>Dauer: 2.5 std(halber Tag)/min 5 std(ganzer Tag)</h6>
-                    <hr>
-                </div>
-                <div class="content col-12 col-md-6">
-                    <p>
-                        Betreuung auf höchstem Niveau, die auf Ihre individuellen Wünsche zugeschnitten ist – der Privatunterricht ist die exklusivste und effektivste Art, den Winterurlaub in den Kitzbüheler Alpen zu genießen. Mit unserem individuellen Service garantieren wir Ihnen nicht nur einen großen Erfolg, sondern auch Flexibilität in Ihrem Tagesablauf.
-                    </p>
-                    <p>
-                        Um sicherzustellen, dass wir Ihren Wunsch erfüllen können, buchen Sie Ihren Privatlehrer – besonders in der Ferienzeit – bitte frühzeitig.
-                        Wir empfehlen generell das Tragen eines Helmes und eines Rückenprotektors. Bei Kindern besteht Helmpflicht.
-                    </p>
-                </div>
+      <!-- Schnellnavigation -->
+      <nav class="subnav" aria-label="Kurse auf dieser Seite">
+        <div class="subnav-inner">
+          <a href="#privat">Privatunterricht</a>
+          <a href="#gruppe">Gruppenkurse</a>
+          <a href="#kids">Special Kids</a>
+          <a href="#race">Race</a>
+          <a href="#safety">Safety First</a>
+          <a href="#morning">Morning Run</a>
+          <a href="#specials">Specials</a>
+        </div>
+      </nav>
+
+      <section class="section grey">
+        <div class="course-list">
+
+          <!-- Kurs 1: Privatunterricht -->
+          <article class="course reveal" id="privat">
+            <div class="course-media">
+              <img class="cover" src="Carving_800x600_bw.png" alt="">
+              <img class="star" src="Logo-Stern.png" alt="">
+              <h2>Privatunterricht Ski & Snowboard</h2>
+              <ul class="facts">
+                <li><i class="fas fa-child" aria-hidden="true"></i>Kinder & Erwachsene</li>
+                <li><i class="fas fa-user-friends" aria-hidden="true"></i>Teilnehmer: 1–2 Personen</li>
+                <li><i class="far fa-clock" aria-hidden="true"></i>Dauer: 2,5 Std. (halber Tag) / min. 5 Std. (ganzer Tag)</li>
+              </ul>
             </div>
-        </div>
-        <!-- card two -->
-        <div class="coursecard" style="background-image: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.7)), url(gruppe.png);">
-            <div class="row">
-                <div class="title col-12 col-md-6">
-                    <h2>Gruppenkurse Ski & Snowboard</h2>
-                    <img src="Logo-Stern.png" alt="" class="logoski">
-                    <h6>Kinder & Erwachsene</h6>
-                    <h6>Teilnehmer: 3-5 bzw. ab 6 Personen</h6>
-                    <h6>Dauer: 10:00-15:30 incl. Mittagsspause</h6>
-                    <hr>
-                </div>
-                <div class="content col-12 col-md-6">
-                    <p>
-                        Mit unseren homogenen Gruppen bieten wir Ihnen eine qualitativ hochwertige Betreuung und einen großen Erfolg für jedes Alter und jedes Niveau.
-                        Der Einstieg in die Gruppenkurse ist jederzeit möglich. Wir bieten sowohl Wochen- als auch Wochenendkurse an.
-                        Die Gruppen der xDIM’s Kurse sind mit maximal 5 Teilnehmern kleiner und ermöglichen eine noch intensivere Betreuung.
-                        Die Kurszeiten sind jeweils von 10.00 – 12.00 Uhr und von 13.00 – 15.30 Uhr.
-                    </p>
-                    <p>
-                        In den Kinderkursen bieten wir Mittagsbetreuung und -essen mit freier Hüttenwahl an (zzgl. ab 12,00 Euro/Tag).
-                        Wir empfehlen generell das Tragen eines Helmes und eines Rückenprotektors. Bei Kindern besteht Helmpflicht.
-                    </p>
-                </div>
+            <div class="course-body">
+              <p>Betreuung auf höchstem Niveau, die auf Ihre individuellen Wünsche zugeschnitten ist – der Privatunterricht ist die exklusivste und effektivste Art, den Winterurlaub in den Kitzbüheler Alpen zu genießen. Mit unserem individuellen Service garantieren wir Ihnen nicht nur einen großen Erfolg, sondern auch Flexibilität in Ihrem Tagesablauf.</p>
+              <p>Um sicherzustellen, dass wir Ihren Wunsch erfüllen können, buchen Sie Ihren Privatlehrer – besonders in der Ferienzeit – bitte frühzeitig.</p>
+              <p class="note"><i class="fas fa-hard-hat" aria-hidden="true"></i><span>Wir empfehlen generell das Tragen eines Helmes und eines Rückenprotektors. Bei Kindern besteht Helmpflicht.</span></p>
+              <div class="course-actions">
+                <a class="btn-action" href="kontakt.html">Jetzt anfragen <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                <a class="btn-ghost" href="preise.html">Preise ansehen</a>
+              </div>
             </div>
-        </div>
-        <!-- card three -->
-        <div class="coursecard" style="background-image: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.7)), url(Kids800x300.png)">
-            <div class="row">
-                <div class="title col-12 col-md-6">
-                    <h2>Special Kids Offer</h2>
-                    <img src="Logo-Stern.png" alt="" class="logoski">
-                    <h6>Teilnehmer: 3-5</h6>
-                    <h6>Dauer: 10:00-12:30</h6>
-                    <hr>
-                </div>
-                <div class="content col-12 col-md-6">
-                    <p>
-                        Gruppenkurs für Kinder bis 4 Jahre.
-                        ½ Tag (2,5 Stunden) in unserem Kinderland an der Mittelstation für unsere ganz großen unter den Kleinen.
+          </article>
 
-                    </p>
-                    <p>
-                        Bei den Kleinen besteht Helmpflicht.
-                    </p>
-                </div>
+          <!-- Kurs 2: Gruppenkurse -->
+          <article class="course reveal" id="gruppe">
+            <div class="course-media">
+              <img class="cover" src="gruppe.png" alt="" loading="lazy" decoding="async">
+              <img class="star" src="Logo-Stern.png" alt="">
+              <h2>Gruppenkurse Ski & Snowboard</h2>
+              <ul class="facts">
+                <li><i class="fas fa-child" aria-hidden="true"></i>Kinder & Erwachsene</li>
+                <li><i class="fas fa-users" aria-hidden="true"></i>Teilnehmer: 3–5 bzw. ab 6 Personen</li>
+                <li><i class="far fa-clock" aria-hidden="true"></i>Dauer: 10:00–15:30 inkl. Mittagspause</li>
+              </ul>
             </div>
-        </div>
-        <!-- card four -->
-        <div class="coursecard" style="background-image: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.7)), url(race800x300.png)">
-            <div class="row">
-                <div class="title col-12 col-md-6">
-                    <h2>Race</h2>
-                    <img src="Logo-Stern.png" alt="" class="logoski">
-                    <h6>Teilnehmer: 3</h6>
-                    <h6>Dauer: nach Absprache</h6>
-                    <hr>
-                </div>
-                <div class="content col-12 col-md-6">
-                    <p>
-                        Für die jungen Profis von Morgen und alle Skifahrer, die Spaß an einem Stangentraining haben.
-                        Ein richtiges Rennen fahren? Für den nächsten Wettkampf trainieren? Oder einfach die Technik verbessern?
-                        Unsere FIS- und rennerfahrenen Skilehrer erarbeiten ein individuelles Programm, das auf den neusten technisch-methodischen Erkenntnissen aufbaut. Auf Anfrage unterstützen wir die Entwicklung der Technik mit einer Videoanalyse.
-                        Der Einstieg in den Kurs ist jederzeit möglich. Es besteht Helmpflicht, darüber hinaus empfehlen wir das Tragen eines Rückenprotektors.
-                    </p>
-                    <p>
-                        Voraussetzung: Gutes bis sehr gutes Skifahr-Niveau!
-                    </p>
-                    <hr>
-                    <ul>
-                        <li>Renntechnik im freien Skilauf</li>
-                        <li>Stangentraining</li>
-                        <li>Ausrüstungs- und Materialtipps</li>
-                        <li>Tipps, Anleitungen und Empfehlungen zur Vorbereitung der Ski</li>
-                    </ul>
-                </div>
+            <div class="course-body">
+              <p>Mit unseren homogenen Gruppen bieten wir Ihnen eine qualitativ hochwertige Betreuung und einen großen Erfolg für jedes Alter und jedes Niveau. Der Einstieg in die Gruppenkurse ist jederzeit möglich. Wir bieten sowohl Wochen- als auch Wochenendkurse an.</p>
+              <p>Die Gruppen der xDIM’s Kurse sind mit maximal 5 Teilnehmern kleiner und ermöglichen eine noch intensivere Betreuung. Die Kurszeiten sind jeweils von 10:00 – 12:00 Uhr und von 13:00 – 15:30 Uhr.</p>
+              <p>In den Kinderkursen bieten wir Mittagsbetreuung und -essen mit freier Hüttenwahl an (zzgl. ab 12,00 Euro/Tag).</p>
+              <p class="note"><i class="fas fa-hard-hat" aria-hidden="true"></i><span>Wir empfehlen generell das Tragen eines Helmes und eines Rückenprotektors. Bei Kindern besteht Helmpflicht.</span></p>
+              <div class="course-actions">
+                <a class="btn-action" href="kontakt.html">Jetzt anfragen <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                <a class="btn-ghost" href="preise.html">Preise ansehen</a>
+              </div>
             </div>
-        </div>
-        <!-- card five -->
-        <div class="coursecard" style="background-image: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.7)), url(safety800x300x.png)">
-            <div class="row">
-                <div class="title col-12 col-md-6">
-                    <h2>Safety First</h2>
-                    <img src="Logo-Stern.png" alt="" class="logoski">
-                    <h6>Teilnehmer: Min. 4 Personen</h6>
-                    <h6>Dauer: nach Absprache</h6>
-                    <hr>
-                </div>
-                <div class="content col-12 col-md-6">
-                    <p>
-                        Erlernen Sie die Grundkenntnisse der Lawinenkunde, Ausrüstungscheck und Piepsersuche mit
-                    </p>
-                    <ul>
-                        <li>Snowcard</li>
-                        <li>Sonde</li>
-                        <li>Piepser</li>
-                        <li>u.v.a.</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-        <!-- card six -->
-        <div class="coursecard" style="background-image: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.7)), url(Winterfoto_800x600_bw.png);">
-            <div class="row">
-                <div class="title col-12 col-md-6">
-                    <h2>Morning Run</h2>
-                    <img src="Logo-Stern.png" alt="" class="logoski">
-                    <h6>Teilnehmer: 1-2 Personen</h6>
-                    <h6>Dauer: 8:30-10:00</h6>
+          </article>
 
-                    <hr>
-                </div>
-                <div class="content col-12 col-md-6">
-                    <p>
-                        Der Privatunterricht für Frühaufsteher. Genießen Sie die perfekt präparierten Pisten und seien Sie mit Ihrem Lehrer einer der ersten am Berg.
-                    </p>
-                    <p>
-                        Der Morning Run empfiehlt sich für alle, die sich dem Feinschliff ihrer Technik widmen möchten.
-                    </p>
-                </div>
+          <!-- Kurs 3: Special Kids Offer -->
+          <article class="course reveal" id="kids">
+            <div class="course-media">
+              <img class="cover" src="Kids800x300.png" alt="" loading="lazy" decoding="async">
+              <img class="star" src="Logo-Stern.png" alt="">
+              <h2>Special Kids Offer</h2>
+              <ul class="facts">
+                <li><i class="fas fa-baby" aria-hidden="true"></i>Kinder bis 4 Jahre</li>
+                <li><i class="fas fa-users" aria-hidden="true"></i>Teilnehmer: 3–5</li>
+                <li><i class="far fa-clock" aria-hidden="true"></i>Dauer: 10:00–12:30</li>
+              </ul>
             </div>
-        </div>
-        <!-- card seven -->
-        <div class="coursecard" style="background-image: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.7)), url(https://images.unsplash.com/photo-1579156618335-f6245e05236a?ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&ixlib=rb-1.2.1&auto=format&fit=crop&w=1160&q=80)">
-            <div class="row">
-                <div class="title col-12 col-md-6">
-                    <h2>Specials</h2>
-                    <img src="Logo-Stern.png" alt="" class="logoski">
-                    <h6>nach Absprache</h6>
-                    <hr>
-                </div>
-                <div class="content col-12 col-md-6">
-                    <h4>Skitouren</h4>
-                    <p>
-                        Einzigartig und unvergesslich. Unsere orts- und gebietskundigen Ski- und Bergführer zeigen Ihnen eine andere Welt der der Kitzbüheler Alpen. Aufstieg, Gipfelstieg und zum Abschluss Pulverschneeabfahrt in eine faszinierende Bergwelt. Wir zeigen Ihnen, wie Sie sicher und mit Freude Ihre Spuren in den Schnee ziehen.
-                    </p>
-                    <p>
-                        Voraussetzung: Gutes bis sehr gutes Skifahr-Niveau!
-                    </p>
-                    <hr>
-                    <h4>Langlauf</h4>
-                    <p>
-                        Das ultimative Erlebnis als Alternative zum alpinen Skilauf, für alle, die einen weiteren Teil der fantastischen Winterwelt kennenlernen möchten.
-                        Entdecken und genießen Sie die vielfältigen und abwechslungsreichen Loipen in Kitzbühel. Egal ob Anfänger, Fortgeschritten oder Könner – ob klassisch oder Skating: Mit der Unterstützung unserer Langlauflehrer erlernen Sie die Technik oder verbessern sie.
-                    </p>
-                    <hr>
-                    <h4>Telemark</h4>
-                    <p>
-                        Zurück zum Ursprung des Skifahrens „Free heel skiing“ – die neue, alte Technik. Wer eine Herausforderung auf Skiern sucht, kommt am Telemark nicht vorbei. Durch den Aufbau von Schuhwerk und Bindung sind unglaubliche Bewegungsfreiheiten gegeben, die höchsten Skispaß vermitteln und neue Impulse geben.
-                    </p>
-                </div>
+            <div class="course-body">
+              <p>Gruppenkurs für Kinder bis 4 Jahre. ½ Tag (2,5 Stunden) in unserem Kinderland an der Mittelstation für unsere ganz Großen unter den Kleinen.</p>
+              <p class="note"><i class="fas fa-hard-hat" aria-hidden="true"></i><span>Bei den Kleinen besteht Helmpflicht.</span></p>
+              <div class="course-actions">
+                <a class="btn-action" href="kontakt.html">Jetzt anfragen <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                <a class="btn-ghost" href="preise.html">Preise ansehen</a>
+              </div>
             </div>
+          </article>
+
+          <!-- Kurs 4: Race -->
+          <article class="course reveal" id="race">
+            <div class="course-media">
+              <img class="cover" src="race800x300.png" alt="" loading="lazy" decoding="async">
+              <img class="star" src="Logo-Stern.png" alt="">
+              <h2>Race</h2>
+              <ul class="facts">
+                <li><i class="fas fa-users" aria-hidden="true"></i>Teilnehmer: 3</li>
+                <li><i class="far fa-clock" aria-hidden="true"></i>Dauer: nach Absprache</li>
+              </ul>
+            </div>
+            <div class="course-body">
+              <p>Für die jungen Profis von Morgen und alle Skifahrer, die Spaß an einem Stangentraining haben. Ein richtiges Rennen fahren? Für den nächsten Wettkampf trainieren? Oder einfach die Technik verbessern?</p>
+              <p>Unsere FIS- und rennerfahrenen Skilehrer erarbeiten ein individuelles Programm, das auf den neusten technisch-methodischen Erkenntnissen aufbaut. Auf Anfrage unterstützen wir die Entwicklung der Technik mit einer Videoanalyse. Der Einstieg in den Kurs ist jederzeit möglich.</p>
+              <ul class="checklist">
+                <li>Renntechnik im freien Skilauf</li>
+                <li>Stangentraining</li>
+                <li>Ausrüstungs- und Materialtipps</li>
+                <li>Tipps, Anleitungen und Empfehlungen zur Vorbereitung der Ski</li>
+              </ul>
+              <p class="note"><i class="fas fa-info-circle" aria-hidden="true"></i><span><strong>Voraussetzung:</strong> Gutes bis sehr gutes Skifahr-Niveau!</span></p>
+              <p class="note"><i class="fas fa-hard-hat" aria-hidden="true"></i><span>Es besteht Helmpflicht, darüber hinaus empfehlen wir das Tragen eines Rückenprotektors.</span></p>
+              <div class="course-actions">
+                <a class="btn-action" href="kontakt.html">Jetzt anfragen <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                <a class="btn-ghost" href="preise.html">Preise ansehen</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Kurs 5: Safety First -->
+          <article class="course reveal" id="safety">
+            <div class="course-media">
+              <img class="cover" src="safety800x300x.png" alt="" loading="lazy" decoding="async">
+              <img class="star" src="Logo-Stern.png" alt="">
+              <h2>Safety First</h2>
+              <ul class="facts">
+                <li><i class="fas fa-users" aria-hidden="true"></i>Teilnehmer: min. 4 Personen</li>
+                <li><i class="far fa-clock" aria-hidden="true"></i>Dauer: nach Absprache</li>
+              </ul>
+            </div>
+            <div class="course-body">
+              <p>Erlernen Sie die Grundkenntnisse der Lawinenkunde, Ausrüstungscheck und Piepsersuche mit</p>
+              <ul class="checklist">
+                <li>Snowcard</li>
+                <li>Sonde</li>
+                <li>Piepser</li>
+                <li>u.v.a.</li>
+              </ul>
+              <div class="course-actions">
+                <a class="btn-action" href="kontakt.html">Jetzt anfragen <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                <a class="btn-ghost" href="preise.html">Preise ansehen</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Kurs 6: Morning Run -->
+          <article class="course reveal" id="morning">
+            <div class="course-media">
+              <img class="cover" src="Winterfoto_800x600_bw.png" alt="" loading="lazy" decoding="async">
+              <img class="star" src="Logo-Stern.png" alt="">
+              <h2>Morning Run</h2>
+              <ul class="facts">
+                <li><i class="fas fa-user-friends" aria-hidden="true"></i>Teilnehmer: 1–2 Personen</li>
+                <li><i class="far fa-clock" aria-hidden="true"></i>Dauer: 8:30–10:00</li>
+              </ul>
+            </div>
+            <div class="course-body">
+              <p>Der Privatunterricht für Frühaufsteher. Genießen Sie die perfekt präparierten Pisten und seien Sie mit Ihrem Lehrer einer der ersten am Berg.</p>
+              <p>Der Morning Run empfiehlt sich für alle, die sich dem Feinschliff ihrer Technik widmen möchten.</p>
+              <div class="course-actions">
+                <a class="btn-action" href="kontakt.html">Jetzt anfragen <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                <a class="btn-ghost" href="preise.html">Preise ansehen</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Kurs 7: Specials -->
+          <article class="course reveal" id="specials">
+            <div class="course-media">
+              <img class="cover" src="https://images.unsplash.com/photo-1579156618335-f6245e05236a?ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&ixlib=rb-1.2.1&auto=format&fit=crop&w=1160&q=80" alt="" loading="lazy" decoding="async">
+              <img class="star" src="Logo-Stern.png" alt="">
+              <h2>Specials</h2>
+              <ul class="facts">
+                <li><i class="fas fa-mountain" aria-hidden="true"></i>Skitouren · Langlauf · Telemark</li>
+                <li><i class="far fa-clock" aria-hidden="true"></i>nach Absprache</li>
+              </ul>
+            </div>
+            <div class="course-body">
+              <div class="sub">
+                <h3>Skitouren</h3>
+                <p>Einzigartig und unvergesslich. Unsere orts- und gebietskundigen Ski- und Bergführer zeigen Ihnen eine andere Welt der Kitzbüheler Alpen. Aufstieg, Gipfelstieg und zum Abschluss Pulverschneeabfahrt in eine faszinierende Bergwelt. Wir zeigen Ihnen, wie Sie sicher und mit Freude Ihre Spuren in den Schnee ziehen.</p>
+                <p class="note"><i class="fas fa-info-circle" aria-hidden="true"></i><span><strong>Voraussetzung:</strong> Gutes bis sehr gutes Skifahr-Niveau!</span></p>
+              </div>
+              <div class="sub">
+                <h3>Langlauf</h3>
+                <p>Das ultimative Erlebnis als Alternative zum alpinen Skilauf, für alle, die einen weiteren Teil der fantastischen Winterwelt kennenlernen möchten. Entdecken und genießen Sie die vielfältigen und abwechslungsreichen Loipen in Kitzbühel. Egal ob Anfänger, Fortgeschritten oder Könner – ob klassisch oder Skating: Mit der Unterstützung unserer Langlauflehrer erlernen Sie die Technik oder verbessern sie.</p>
+              </div>
+              <div class="sub">
+                <h3>Telemark</h3>
+                <p>Zurück zum Ursprung des Skifahrens „Free heel skiing“ – die neue, alte Technik. Wer eine Herausforderung auf Skiern sucht, kommt am Telemark nicht vorbei. Durch den Aufbau von Schuhwerk und Bindung sind unglaubliche Bewegungsfreiheiten gegeben, die höchsten Skispaß vermitteln und neue Impulse geben.</p>
+              </div>
+              <div class="course-actions">
+                <a class="btn-action" href="kontakt.html">Jetzt anfragen <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                <a class="btn-ghost" href="preise.html">Preise ansehen</a>
+              </div>
+            </div>
+          </article>
+
         </div>
+      </section>
 
-    <div class="footer">
-        <!-- option to directly open email? -->
-        <a href="mailto:info@skischule-jochberg-wagstaett.at"><i class="far fa-envelope"></i></a>
-        <a href="https://www.youtube.com/user/SkischuleWagstaett"><i class="fab fa-youtube"></i></a>
-        <a href="https://www.facebook.com/TirolerSkischuleJochbergWagstaett"><i class="fab fa-facebook"></i></a>
-        <a href="https://www.instagram.com/skischule_wagstaett_tsjw/"><i class="fab fa-instagram"></i></a>
-    </div>
-    <div class="imp text-center"><a href="impressum.html">Impressum</a></div>
+      <!-- Abschluss -->
+      <section class="cta-band">
+        <div class="reveal">
+          <h2>Nicht sicher, welcher Kurs passt?</h2>
+          <p>Wir beraten Sie gerne persönlich und finden gemeinsam das richtige Angebot.</p>
+          <a class="btn-action" href="kontakt.html">Anmeldung & Information <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </section>
+    </main>
 
+    <footer class="site-footer">
+      <div class="social">
+        <a href="mailto:info@skischule-jochberg-wagstaett.at" aria-label="E-Mail"><i class="far fa-envelope" aria-hidden="true"></i></a>
+        <a href="https://www.youtube.com/user/SkischuleWagstaett" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+        <a href="https://www.facebook.com/TirolerSkischuleJochbergWagstaett" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+        <a href="https://www.instagram.com/skischule_wagstaett_tsjw/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+      </div>
+      <div class="imp"><a href="impressum.html">Impressum</a></div>
+    </footer>
+
+    <script src="site.js" defer></script>
   </body>
 </html>
